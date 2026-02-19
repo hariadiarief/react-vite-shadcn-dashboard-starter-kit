@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "nodes": {
+    "src/features/posts/index.tsx": {
+      "uid": "01KHT8Z1CPP05J95GWTDECQ19A",
+      "type": "page",
+      "route": "/"
+    },
+    "src/features/payment/index.tsx": {
+      "uid": "01KHT8Z1CPH3EQ9NXWYBK1SNTW",
+      "type": "page",
+      "route": "/payment"
+    },
+    "src/features/kanban/index.tsx": {
+      "uid": "01KHT8Z1CP38DG2X7Q087ACR23",
+      "type": "page",
+      "route": "/kanban"
+    }
+  }
+}

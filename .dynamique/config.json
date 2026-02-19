@@ -1,0 +1,30 @@
+{
+  "appRoot": "",
+  "framework": "vite",
+  "packageManager": "npm",
+  "installCommand": "",
+  "devCommand": "npm run dev",
+  "devPort": 5173,
+  "buildCommand": "npm run build",
+  "buildOutputDir": "dist",
+  "previewStrategy": "none",
+  "routes": [
+    {
+      "path": "src/features/posts",
+      "route": "/",
+      "name": "Post"
+    },
+    {
+      "path": "src/features/authentication/register",
+      "route": "/register",
+      "name": "Register"
+    },
+    {
+      "path": "react-router",
+      "route": "*",
+      "name": "Navigate"
+    }
+  ],
+  "gitBranch": "main",
+  "gitRemote": "https://github.com/hariadiarief/react-vite-shadcn-dashboard-starter-kit.git"
+}

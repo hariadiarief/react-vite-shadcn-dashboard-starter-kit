@@ -1,0 +1,17 @@
+{
+  "01KHT8Z1CPP05J95GWTDECQ19A": {
+    "type": "page",
+    "path": "src/features/posts/index.tsx",
+    "route": "/"
+  },
+  "01KHT8Z1CPH3EQ9NXWYBK1SNTW": {
+    "type": "page",
+    "path": "src/features/payment/index.tsx",
+    "route": "/payment"
+  },
+  "01KHT8Z1CP38DG2X7Q087ACR23": {
+    "type": "page",
+    "path": "src/features/kanban/index.tsx",
+    "route": "/kanban"
+  }
+}

@@ -1,5 +1,7 @@
 # Shadcn Admin Dashboard
 
+> Sandbox git push test — Dynamic Interfaces
+
 Admin dashboard starter kit developed with React, Vite, Shadcn etc.
 
 ## Features
